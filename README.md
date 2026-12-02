@@ -72,6 +72,7 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Cheerio](https://github.com/cheeriojs/cheerio) - jQuery implementation in Node.js for DOM emulation.
 * [jsdom](https://github.com/jsdom/jsdom) - DOM implementation in Node.js to emulate real browsers.
 * [Node-crawler](https://github.com/bda-research/node-crawler) - Web Crawler/Spider for Node.js using server-side DOM.
+* [Phase Proxy](https://phase.xyz/docs/md/proxy-quickstart.md) - Pay-per-use SOCKS5 proxy for AI agents that tunnels traffic over iroh to exit nodes of the Phase network.
 * [Postman](https://www.getpostman.com) - API requests and development tool with automation options.
 * [X-Ray](https://github.com/matthewmueller/x-ray) - Web Scraper with composable API and extra drivers.
 
