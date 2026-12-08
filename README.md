@@ -53,6 +53,7 @@ Browser automation is the act of executing actions automatically in a web browse
 * [bdg](https://github.com/szymdzum/browser-debugger-cli) - Command line tool for coding agents to drive and debug Chrome over the DevTools Protocol, with commands for the DOM, network and console.
 * [BrowserBook](https://browserbook.com) - AI-powered browser automation IDE with inline browser & coding agent built on top of Playwright.
 * [Browser-Use](https://github.com/browser-use/browser-use) - Python library and service to automate browsing using AI agents and Chrome DevTools Protocol.
+* [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) - Python permission layer that lets an AI agent's safe browser steps run and asks a person before steps that pay, send, delete, upload or accept terms, for Playwright, MCP and agent-browser.
 * [Clawbrowser](https://github.com/clawbrowser/clawbrowser) - Managed Chromium runtime for AI agents with isolated profiles, built-in fingerprint and proxy management, exposed over CDP for Playwright and Puppeteer.
 * [e2e](https://github.com/e2e-inc/e2e) - End-to-end testing framework with a Playwright browser engine, natural-language agent steps, and replay of verified actions.
 * [Firecrawl](https://docs.firecrawl.dev/features/browser) - Browser sandbox for AI agents to interact with live pages using prompts or Playwright code, with no local setup.
@@ -65,7 +66,6 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Steel Browser](https://github.com/steel-dev/steel-browser) - Open-source browser sandbox and API for AI agents with session-backed automation, screenshots, PDFs, and anti-bot tooling.
 * [Webcmd](https://github.com/agentrhq/webcmd) - CLI that learns a site's navigation once and compiles it into reusable deterministic commands for AI agents.
 * [CamoFox Browser](https://github.com/jo-inc/camofox-browser) - Stealth headless browser for AI agents built on a Firefox fork with C++ fingerprint spoofing to bypass Cloudflare, Akamai, and bot detection.
-* [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) - Python permission layer that lets an AI agent's safe browser steps run and asks a person before steps that pay, send, delete, upload or accept terms, for Playwright, MCP and agent-browser.
 
 ### Related tools
 
