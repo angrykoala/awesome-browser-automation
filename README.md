@@ -65,6 +65,7 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Steel Browser](https://github.com/steel-dev/steel-browser) - Open-source browser sandbox and API for AI agents with session-backed automation, screenshots, PDFs, and anti-bot tooling.
 * [Webcmd](https://github.com/agentrhq/webcmd) - CLI that learns a site's navigation once and compiles it into reusable deterministic commands for AI agents.
 * [CamoFox Browser](https://github.com/jo-inc/camofox-browser) - Stealth headless browser for AI agents built on a Firefox fork with C++ fingerprint spoofing to bypass Cloudflare, Akamai, and bot detection.
+* [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) - Python permission layer that lets an AI agent's safe browser steps run and asks a person before steps that pay, send, delete, upload or accept terms, for Playwright, MCP and agent-browser.
 
 ### Related tools
 
