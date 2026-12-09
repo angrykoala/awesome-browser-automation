@@ -87,4 +87,5 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium#readme) - Curated list of Selenium resources and related tools.
 * [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - Comprehensive list of tools, programming libraries and web services used in web scraping.
 * [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) - Detailed list of multiple headless browsers.
+* [nodriver Production Patterns](https://github.com/YasakaH/nodriver-production-patterns) - Patterns for persistent browser profiles, session health checks, retries with backoff and browser recovery in nodriver.
 * [WebDriver Specification](https://www.w3.org/TR/webdriver1) - Standard definition of agents to control a browser.
