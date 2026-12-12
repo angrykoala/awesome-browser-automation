@@ -56,6 +56,7 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Clawbrowser](https://github.com/clawbrowser/clawbrowser) - Managed Chromium runtime for AI agents with isolated profiles, built-in fingerprint and proxy management, exposed over CDP for Playwright and Puppeteer.
 * [e2e](https://github.com/e2e-inc/e2e) - End-to-end testing framework with a Playwright browser engine, natural-language agent steps, and replay of verified actions.
 * [Firecrawl](https://docs.firecrawl.dev/features/browser) - Browser sandbox for AI agents to interact with live pages using prompts or Playwright code, with no local setup.
+* [Leaka](https://github.com/Ary0520/Leaka-AI) - Opens a running web app in a real browser, uses it like a person would, and reports only the bugs it can reproduce a second time. CLI, MCP server and GitHub Action.
 * [Libretto](https://github.com/saffron-health/libretto) - Open-source Playwright-based toolkit and CLI for coding agents to inspect pages, capture network traffic, record actions, and generate automation scripts.
 * [onUI](https://github.com/onllm-dev/onUI) - Browser extension and MCP server for annotation-first UI pair programming with AI agents.
 * [OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt) - Open-source verified browser and desktop automation engine with independent post-action read-back, drift halting, and signed Ed25519 DSSE receipts.
