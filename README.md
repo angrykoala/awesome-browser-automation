@@ -85,6 +85,7 @@ Browser automation is the act of executing actions automatically in a web browse
 
 ## Resources
 
+* [Awesome Browser Agents](https://github.com/ethos-browser/awesome-browser-agents) - Curated list of browser agents and agent browser infrastructure.
 * [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium#readme) - Curated list of Selenium resources and related tools.
 * [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - Comprehensive list of tools, programming libraries and web services used in web scraping.
 * [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) - Detailed list of multiple headless browsers.
