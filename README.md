@@ -73,6 +73,7 @@ Browser automation is the act of executing actions automatically in a web browse
 * [jsdom](https://github.com/jsdom/jsdom) - DOM implementation in Node.js to emulate real browsers.
 * [Node-crawler](https://github.com/bda-research/node-crawler) - Web Crawler/Spider for Node.js using server-side DOM.
 * [Postman](https://www.getpostman.com) - API requests and development tool with automation options.
+* [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Open-source MCP server and CLI that return public web data (YouTube, TikTok, Amazon, Google Search and Maps) as JSON through ready-made scraping endpoints.
 * [X-Ray](https://github.com/matthewmueller/x-ray) - Web Scraper with composable API and extra drivers.
 
 ## Articles
