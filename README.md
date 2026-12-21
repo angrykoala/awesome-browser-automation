@@ -69,6 +69,7 @@ Browser automation is the act of executing actions automatically in a web browse
 
 ### Related tools
 
+* [Mockatoo](https://mockatoo.globalunderdog.com) - Free hosted mock OAuth provider for testing Google, Microsoft, GitHub, Apple, Discord, LinkedIn, X, and Facebook sign-in in Playwright, Cypress, and Selenium.
 * [Buglesstack](https://buglesstack.com/) - Debugging platform for browser automation tools.
 * [Cheerio](https://github.com/cheeriojs/cheerio) - jQuery implementation in Node.js for DOM emulation.
 * [jsdom](https://github.com/jsdom/jsdom) - DOM implementation in Node.js to emulate real browsers.
