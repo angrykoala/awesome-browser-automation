@@ -49,6 +49,7 @@ Browser automation is the act of executing actions automatically in a web browse
 
 ### AI
 
+* [Ace in the Hole](https://aceinthehole.dpdns.org) - Let an AI agent drive your own desktop Chrome to navigate, click, and fill forms, with a private HTTPS mailbox for reading results. Free to install; $5/month.
 * [Agent Browser](https://github.com/vercel-labs/agent-browser) - Fast browser automation CLI for AI agents with semantic snapshots, session persistence, and MCP support.
 * [Alumnium](https://alumnium.ai) - Open-source AI-powered test automation library on top of Playwright/Selenium.
 * [bdg](https://github.com/szymdzum/browser-debugger-cli) - Command line tool for coding agents to drive and debug Chrome over the DevTools Protocol, with commands for the DOM, network and console.
