@@ -71,6 +71,7 @@ Browser automation is the act of executing actions automatically in a web browse
 
 * [Buglesstack](https://buglesstack.com/) - Debugging platform for browser automation tools.
 * [Cheerio](https://github.com/cheeriojs/cheerio) - jQuery implementation in Node.js for DOM emulation.
+* [domcast](https://github.com/ukanwat/domcast) - Recorder that saves a Chromium session as the page's own HTML instead of video, and can export the clicks and typing as a Playwright test.
 * [jsdom](https://github.com/jsdom/jsdom) - DOM implementation in Node.js to emulate real browsers.
 * [Node-crawler](https://github.com/bda-research/node-crawler) - Web Crawler/Spider for Node.js using server-side DOM.
 * [Postman](https://www.getpostman.com) - API requests and development tool with automation options.
