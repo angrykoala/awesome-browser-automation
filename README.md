@@ -52,6 +52,7 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Agent Browser](https://github.com/vercel-labs/agent-browser) - Fast browser automation CLI for AI agents with semantic snapshots, session persistence, and MCP support.
 * [Alumnium](https://alumnium.ai) - Open-source AI-powered test automation library on top of Playwright/Selenium.
 * [bdg](https://github.com/szymdzum/browser-debugger-cli) - Command line tool for coding agents to drive and debug Chrome over the DevTools Protocol, with commands for the DOM, network and console.
+* [Browser4](https://github.com/platonai/Browser4) - Drives Chrome, Edge, Brave and other CDP-speaking engines through one CLI, MCP server and REST API, with ARIA snapshots, X-SQL extraction, crawling and swarm scale-out.
 * [BrowserBook](https://browserbook.com) - AI-powered browser automation IDE with inline browser & coding agent built on top of Playwright.
 * [Browser-Use](https://github.com/browser-use/browser-use) - Python library and service to automate browsing using AI agents and Chrome DevTools Protocol.
 * [Clawbrowser](https://github.com/clawbrowser/clawbrowser) - Managed Chromium runtime for AI agents with isolated profiles, built-in fingerprint and proxy management, exposed over CDP for Playwright and Puppeteer.
