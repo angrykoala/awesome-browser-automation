@@ -89,3 +89,5 @@ Browser automation is the act of executing actions automatically in a web browse
 * [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - Comprehensive list of tools, programming libraries and web services used in web scraping.
 * [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) - Detailed list of multiple headless browsers.
 * [WebDriver Specification](https://www.w3.org/TR/webdriver1) - Standard definition of agents to control a browser.
+
+* [RegisterHub](https://github.com/waw666waw666/RegisterHub) - Zero-dependency Python framework for universal account registration automation with a web Studio workbench and autonomous AI agent.
