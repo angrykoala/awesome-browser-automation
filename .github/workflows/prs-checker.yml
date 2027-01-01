@@ -8,7 +8,7 @@ permissions:
     pull-requests: write
 
 jobs:
-    close-joke-prs:
+    check-pr:
         if: contains(github.event.pull_request.body, 'joke')
         runs-on: ubuntu-latest
         steps:
