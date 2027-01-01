@@ -1,0 +1,20 @@
+name: Close joke pull requests
+
+on:
+    pull_request_target:
+        types: [opened, edited, reopened]
+
+permissions:
+    pull-requests: write
+
+jobs:
+    close-joke-prs:
+        if: contains(github.event.pull_request.body, 'joke')
+        runs-on: ubuntu-latest
+        steps:
+            - name: Close pull request
+              env:
+                  GH_TOKEN: ${{ github.token }}
+                  GH_REPO: ${{ github.repository }}
+                  PR_NUMBER: ${{ github.event.pull_request.number }}
+              run: gh pr close "$PR_NUMBER"
