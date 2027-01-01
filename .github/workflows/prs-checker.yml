@@ -1,4 +1,4 @@
-name: Close joke pull requests
+name: Check pull request
 
 on:
     pull_request_target:
